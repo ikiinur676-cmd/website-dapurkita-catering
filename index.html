@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DapurKita Catering | Pesan Catering Online</title>
+  <meta name="description" content="DapurKita Catering: pesan nasi kotak, prasmanan, dan catering harian secara online.">
+  <link rel="icon" href="assets/images/logo.jpg" type="image/jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <!-- CSS eksternal -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== HEADER & NAVBAR ===== -->
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Navigasi utama">
+      <a href="#beranda" class="brand" data-page="beranda">
+        <img src="assets/images/logo.jpg" alt="" width="40" height="40">
+        <span>DapurKita <small>Catering</small></span>
+      </a>
+      <button id="btn-menu" class="nav-toggle" aria-label="Buka menu navigasi" aria-expanded="false">&#9776;</button>
+      <ul id="nav-links" class="nav-links">
+        <li><a href="#beranda" data-page="beranda">Beranda</a></li>
+        <li><a href="#tentang" data-page="tentang">Tentang Kami</a></li>
+        <li><a href="#menu" data-page="menu">Menu</a></li>
+        <li><a href="#paket" data-page="paket">Paket</a></li>
+        <li><a href="#pemesanan" data-page="pemesanan">Pemesanan</a></li>
+        <li><a href="#pesanan" data-page="pesanan">Pesanan Saya <span id="badge-pesanan" class="badge">0</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== HALAMAN 1: BERANDA ===== -->
+    <section id="beranda" class="page">
+      <div class="hero">
+        <div class="container hero-grid">
+          <div class="hero-text">
+            <h1>Makan enak untuk setiap acara, diantar tepat waktu.</h1>
+            <p>Dari nasi kotak kuliah sampai prasmanan pernikahan, DapurKita memasak segar setiap hari dengan bahan pilihan.</p>
+            <div class="hero-actions">
+              <a href="#pemesanan" class="btn btn-accent" data-page="pemesanan">Pesan Sekarang</a>
+              <a href="#menu" class="btn btn-outline-light" data-page="menu">Lihat Menu</a>
+            </div>
+          </div>
+          <img class="hero-img" src="assets/images/hero.jpg" alt="Ilustrasi sepiring nasi ayam bakar dengan lalapan" width="800" height="640">
+        </div>
+      </div>
+
+      <div class="container section">
+        <h2 class="section-title">Kenapa memilih DapurKita?</h2>
+        <div class="grid grid-4">
+          <article class="card feature"><h3>Bahan segar</h3><p>Dibeli pagi hari dan dimasak sesuai jadwal pengiriman.</p></article>
+          <article class="card feature"><h3>Tepat waktu</h3><p>Kamu pilih tanggal dan jam antar, kami yang menyesuaikan dapur.</p></article>
+          <article class="card feature"><h3>Harga transparan</h3><p>Total dihitung otomatis di formulir, tanpa biaya tersembunyi.</p></article>
+          <article class="card feature"><h3>Untuk semua acara</h3><p>Mahasiswa, keluarga, kantor, sampai hajatan besar.</p></article>
+        </div>
+      </div>
+
+      <div class="band">
+        <div class="container section">
+          <h2 class="section-title">Kata pelanggan</h2>
+          <p class="muted center">Contoh testimoni untuk keperluan demo UAS.</p>
+          <div class="grid grid-3">
+            <article class="card quote"><p>"Pesan 60 nasi kotak untuk seminar jurusan, semuanya datang sebelum acara mulai."</p><footer>Rizky, Panitia Seminar</footer></article>
+            <article class="card quote"><p>"Rendangnya empuk dan bumbunya terasa. Keluarga besar kami suka."</p><footer>Bu Wulan, Arisan Keluarga</footer></article>
+            <article class="card quote"><p>"Langganan catering harian untuk kantor. Menunya berganti, tidak bosan."</p><footer>Dimas, Admin Kantor</footer></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== HALAMAN 2: TENTANG KAMI ===== -->
+    <section id="tentang" class="page">
+      <div class="container section">
+        <h1 class="page-title">Tentang DapurKita Catering</h1>
+        <div class="grid grid-2">
+          <article class="card">
+            <h2>Profil</h2>
+            <p>DapurKita Catering adalah usaha catering rumahan yang melayani pesanan nasi kotak, prasmanan, dan makan siang harian. Kami memulai dari dapur kecil dengan satu keyakinan: makanan untuk orang banyak tetap harus terasa seperti masakan rumah.</p>
+            <p>Kami melayani mahasiswa, keluarga, perusahaan, dan masyarakat umum.</p>
+          </article>
+          <article class="card">
+            <h2>Informasi layanan</h2>
+            <ul class="list">
+              <li>Jam operasional: Senin-Sabtu, 06.00-20.00</li>
+              <li>Pemesanan minimal H-1 sebelum pengiriman</li>
+              <li>Pengiriman ke wilayah sekitar dapur kami</li>
+              <li>Pembayaran disepakati melalui WhatsApp (website ini hanya simulasi pemesanan)</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h2>Visi</h2>
+            <p>Menjadi catering pilihan masyarakat yang dikenal karena rasa, ketepatan waktu, dan harga yang jujur.</p>
+          </article>
+          <article class="card">
+            <h2>Misi</h2>
+            <ul class="list">
+              <li>Memasak dengan bahan segar dan higienis.</li>
+              <li>Mengantar pesanan sesuai waktu yang dijanjikan.</li>
+              <li>Menyediakan pilihan menu untuk berbagai anggaran.</li>
+            </ul>
+          </article>
+        </div>
+
+        <h2 class="section-title">Pertanyaan yang sering diajukan</h2>
+        <div class="faq" id="faq">
+          <article class="faq-item">
+            <button class="faq-q" aria-expanded="false">Berapa minimal pemesanan?</button>
+            <div class="faq-a"><p>Minimal 1 porsi untuk menu nasi kotak. Untuk paket acara, kami sarankan minimal 30 porsi.</p></div>
+          </article>
+          <article class="faq-item">
+            <button class="faq-q" aria-expanded="false">Apakah bisa memesan untuk hari ini?</button>
+            <div class="faq-a"><p>Formulir menerima tanggal mulai hari ini, tetapi ketersediaan tetap dikonfirmasi lewat WhatsApp.</p></div>
+          </article>
+          <article class="faq-item">
+            <button class="faq-q" aria-expanded="false">Apakah ada pembayaran online?</button>
+            <div class="faq-a"><p>Belum. Website ini adalah simulasi pemesanan: data pesanan hanya disimpan di browser kamu.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== HALAMAN 3: MENU ===== -->
+    <section id="menu" class="page">
+      <div class="container section">
+        <h1 class="page-title">Menu Catering</h1>
+        <div class="toolbar">
+          <label class="field-inline">
+            <span>Cari menu</span>
+            <input type="search" id="cari-menu" placeholder="Contoh: ayam">
+          </label>
+          <label class="field-inline">
+            <span>Kategori</span>
+            <select id="filter-kategori"><option value="semua">Semua kategori</option></select>
+          </label>
+        </div>
+        <div id="status-menu" class="notice" role="status">Memuat menu...</div>
+        <div id="daftar-menu" class="grid grid-4"></div>
+      </div>
+    </section>
+
+    <!-- ===== HALAMAN 4: PAKET ===== -->
+    <section id="paket" class="page">
+      <div class="container section">
+        <h1 class="page-title">Paket Catering</h1>
+        <p class="muted">Harga per porsi. Total dihitung di halaman pemesanan.</p>
+        <div id="daftar-paket" class="grid grid-3"></div>
+      </div>
+    </section>
+
+    <!-- ===== HALAMAN 5: PEMESANAN ===== -->
+    <section id="pemesanan" class="page">
+      <div class="container section">
+        <h1 class="page-title">Form Pemesanan</h1>
+        <div class="order-layout">
+          <form id="form-pesan" class="card form" novalidate>
+            <div class="field">
+              <label for="nama">Nama pelanggan</label>
+              <input type="text" id="nama" name="nama" placeholder="Nama lengkap">
+              <small class="error" id="err-nama"></small>
+            </div>
+            <div class="field">
+              <label for="wa">Nomor WhatsApp</label>
+              <input type="tel" id="wa" name="wa" placeholder="Contoh: 081234567890">
+              <small class="error" id="err-wa"></small>
+            </div>
+            <div class="field">
+              <label for="alamat">Alamat pengiriman</label>
+              <textarea id="alamat" name="alamat" rows="3" placeholder="Jalan, nomor, kelurahan, kota"></textarea>
+              <small class="error" id="err-alamat"></small>
+            </div>
+            <div class="field">
+              <label for="pilihan">Pilihan menu atau paket</label>
+              <select id="pilihan" name="pilihan"><option value="">Pilih menu atau paket</option></select>
+              <small class="error" id="err-pilihan"></small>
+            </div>
+            <div class="row">
+              <div class="field">
+                <label for="jumlah">Jumlah porsi</label>
+                <input type="number" id="jumlah" name="jumlah" min="1" step="1" value="1">
+                <small class="error" id="err-jumlah"></small>
+              </div>
+              <div class="field">
+                <label for="tanggal">Tanggal pengiriman</label>
+                <input type="date" id="tanggal" name="tanggal">
+                <small class="error" id="err-tanggal"></small>
+              </div>
+              <div class="field">
+                <label for="jam">Jam pengiriman</label>
+                <input type="time" id="jam" name="jam">
+                <small class="error" id="err-jam"></small>
+              </div>
+            </div>
+            <div class="field">
+              <label for="catatan">Catatan tambahan (opsional)</label>
+              <textarea id="catatan" name="catatan" rows="2" placeholder="Contoh: tidak pakai sambal"></textarea>
+            </div>
+            <div class="actions">
+              <button type="submit" class="btn btn-primary">Buat Pesanan</button>
+              <button type="reset" id="btn-reset" class="btn btn-ghost">Kosongkan Form</button>
+            </div>
+          </form>
+
+          <aside class="card summary" aria-live="polite">
+            <h2>Ringkasan</h2>
+            <dl>
+              <dt>Pilihan</dt><dd id="sum-nama">-</dd>
+              <dt>Harga per porsi</dt><dd id="sum-harga">Rp 0</dd>
+              <dt>Jumlah porsi</dt><dd id="sum-jumlah">0</dd>
+            </dl>
+            <div class="total"><span>Total pembayaran</span><strong id="sum-total">Rp 0</strong></div>
+            <p class="muted small">Simulasi pemesanan. Tidak ada pembayaran online; pembayaran disepakati lewat WhatsApp.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== HALAMAN 6: DAFTAR PESANAN ===== -->
+    <section id="pesanan" class="page">
+      <div class="container section">
+        <div class="page-head">
+          <h1 class="page-title">Pesanan Saya</h1>
+          <a href="#pemesanan" class="btn btn-primary" data-page="pemesanan">Tambah Pesanan Baru</a>
+        </div>
+        <div id="daftar-pesanan" class="orders"></div>
+        <div id="kosong-pesanan" class="empty" hidden>
+          <p>Belum ada pesanan. Pilih menu lalu buat pesanan pertamamu.</p>
+          <a href="#menu" class="btn btn-primary" data-page="menu">Lihat Menu</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong class="footer-brand">DapurKita Catering</strong>
+        <p>Catering untuk mahasiswa, keluarga, dan perusahaan.</p>
+      </div>
+      <div>
+        <strong>Halaman</strong>
+        <ul>
+          <li><a href="#menu" data-page="menu">Menu</a></li>
+          <li><a href="#paket" data-page="paket">Paket</a></li>
+          <li><a href="#pemesanan" data-page="pemesanan">Pemesanan</a></li>
+        </ul>
+      </div>
+      <div>
+        <strong>Kontak (contoh)</strong>
+        <p>WhatsApp: 0812-3456-7890<br>Email: halo@dapurkita.example</p>
+      </div>
+    </div>
+    <p class="copy">&copy; 2026 DapurKita Catering. Project UAS Pemrograman Web 1, absen 23.</p>
+  </footer>
+
+  <!-- ===== MODAL DETAIL PESANAN ===== -->
+  <div id="modal" class="modal" style="display:none">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modal-judul">
+      <h2 id="modal-judul">Detail Pesanan</h2>
+      <dl id="modal-isi" class="detail"></dl>
+      <button id="modal-tutup" class="btn btn-primary">Tutup</button>
+    </div>
+  </div>
+
+  <!-- ===== TOAST NOTIFIKASI ===== -->
+  <div id="toast" class="toast" role="status" aria-live="polite" style="display:none"></div>
+
+  <!-- jQuery via CDN, dengan cadangan CDN lain jika gagal dimuat -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script>window.jQuery || document.write('<script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"><\/script>')</script>
+  <script src="js/script.js"></script>
+</body>
+</html>

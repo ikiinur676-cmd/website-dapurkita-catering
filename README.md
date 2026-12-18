@@ -85,6 +85,37 @@ Koneksi internet dibutuhkan untuk memuat jQuery dan font dari CDN.
 | AJAX | `$.ajax()` mengambil `data/menu.json` tanpa reload | fungsi `muatMenu()` |
 | LocalStorage | `setItem` dan `getItem` pada key `dapurkita_pesanan` | bagian 3 |
 
+## 6. SCREENSHOT WEBSITE DAPURKITA CATERING
+
+Berikut merupakan dokumentasi tampilan website DapurKita Catering yang telah dibuat.
+
+### 6.1 Halaman Beranda
+Halaman utama yang menampilkan identitas, tagline, dan informasi singkat DapurKita Catering.
+
+![Halaman Beranda](screenshots/beranda.png)
+
+### 6.2 Halaman Menu
+Menampilkan berbagai pilihan menu makanan lengkap dengan gambar, nama menu, deskripsi, dan harga.
+
+![Halaman Menu](screenshots/menu.png)
+
+### 6.3 Halaman Paket Catering
+Menampilkan pilihan paket catering yang tersedia untuk memenuhi kebutuhan berbagai acara.
+
+![Halaman Paket Catering](screenshots/paket.png)
+
+### 6.4 Halaman Tentang Kami
+Menampilkan informasi mengenai profil dan layanan DapurKita Catering.
+
+![Halaman Tentang Kami](screenshots/tentangkami.png)
+
+### 6.5 Halaman Form Pemesanan
+Menampilkan formulir pemesanan yang dapat digunakan pelanggan untuk mengisi informasi pesanan catering.
+
+![Form Pemesanan](screenshots/formpesanan.png)
+
+---
+
 
 ## Video Presentasi
 

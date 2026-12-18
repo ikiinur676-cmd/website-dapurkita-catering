@@ -93,6 +93,7 @@ Klik link berikut untuk melihat video presentasi website DapurKita:
 [▶ Tonton Video Presentasi DapurKita di YouTube](https://youtu.be/IxyjDj6n2Qc)`
 
 ## 13. Repository GitHub
+https://ikiinur676-cmd.github.io/website-dapurkita-catering/
 
-`[https://ikiinur676-cmd.github.io/website-dapurkita-catering/]`
+
 

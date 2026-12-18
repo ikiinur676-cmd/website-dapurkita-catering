@@ -112,7 +112,7 @@ Menampilkan informasi mengenai profil dan layanan DapurKita Catering.
 ### 6.5 Halaman Form Pemesanan
 Menampilkan formulir pemesanan yang dapat digunakan pelanggan untuk mengisi informasi pesanan catering.
 
-![Form Pemesanan](screenshots/formpesanan.png)
+![Form Pemesanan](screenshots/formpemesanan.png)
 
 ---
 

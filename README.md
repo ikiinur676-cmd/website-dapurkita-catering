@@ -6,9 +6,9 @@ Website pemesanan catering online (simulasi) untuk **UAS Pemrograman Web 1**.
 
 | | |
 |---|---|
-| Nama | `[ISI NAMA LENGKAP]` |
-| NIM | `[ISI NIM]` |
-| Kelas | `[ISI KELAS]` |
+| Nama | `[RIFQI NUR FIRIAN]` |
+| NIM | `[241091700038]` |
+| Kelas | `[05SISE001]` |
 | Mata Kuliah | Pemrograman Web 1 |
 
 ## 2. Nomor Absensi
@@ -85,24 +85,14 @@ Koneksi internet dibutuhkan untuk memuat jQuery dan font dari CDN.
 | AJAX | `$.ajax()` mengambil `data/menu.json` tanpa reload | fungsi `muatMenu()` |
 | LocalStorage | `setItem` dan `getItem` pada key `dapurkita_pesanan` | bagian 3 |
 
-## 11. Screenshot
 
-| Beranda | Menu |
-|---|---|
-| `[TEMPEL SCREENSHOT]` | `[TEMPEL SCREENSHOT]` |
+## Video Presentasi
 
-| Pemesanan | Pesanan Saya |
-|---|---|
-| `[TEMPEL SCREENSHOT]` | `[TEMPEL SCREENSHOT]` |
+Klik link berikut untuk melihat video presentasi website DapurKita:
 
-## 12. Video Tutorial
-
-`[TEMPEL TAUTAN VIDEO YOUTUBE/DRIVE]`
+[▶ Tonton Video Presentasi DapurKita di YouTube](https://youtu.be/IxyjDj6n2Qc)`
 
 ## 13. Repository GitHub
 
-`[TEMPEL TAUTAN REPOSITORY]`
+`[https://ikiinur676-cmd.github.io/website-dapurkita-catering/]`
 
-## Catatan
-
-Gambar menu adalah ilustrasi SVG buatan sendiri di `assets/images/`. Kamu bisa menggantinya dengan foto asli: taruh file di folder yang sama lalu ubah nilai `gambar` di `data/menu.json`. Testimoni dan kontak adalah data contoh.
